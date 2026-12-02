@@ -6,16 +6,13 @@ on:
 
 env:
   IMAGE_REGISTRY_URL: ghcr.io
-  ###############################################
-  ### Replace <username> with GitHub username ###
-  ###############################################
   DOCKER_IMAGE_NAME: phindigee628-creator-azure-ttt
   AZURE_WEBAPP_NAME: phindigee628-creator-ttt-app
-  ###############################################
 
 jobs:
   build:
     if: contains(github.event.pull_request.labels.*.name, 'stage')
+
     runs-on: ubuntu-latest
 
     steps:
